@@ -8,6 +8,7 @@ import Manifesto from "./sections/Manifesto";
 import Playground from "./sections/Playground";
 import Gallery from "./sections/Gallery";
 import Contact from "./sections/Contact";
+import SmoothScroll from "./components/SmoothScroll";
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -15,6 +16,7 @@ function App() {
   return (
     <>
       <CustomCursor />
+      <SmoothScroll />
 
       <AnimatePresence>
         {loading && (
