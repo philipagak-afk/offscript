@@ -1,7 +1,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
-import MagneticButton from "../components/MagneticButton";
+
 
 function Hero() {
   return (
