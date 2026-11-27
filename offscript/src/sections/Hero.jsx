@@ -5,7 +5,7 @@ import MagneticButton from "../components/MagneticButton";
 
 function Hero() {
   return (
-    <section className="relative min-h-screen bg-[#101010] text-[#F3F0E8] overflow-hidden">
+    <section id="home" className="relative min-h-screen bg-[#101010] text-[#F3F0E8] overflow-hidden">
 
       {/* Background decoration */}
       <div className="absolute inset-0 pointer-events-none">
@@ -21,43 +21,7 @@ function Hero() {
         />
       </div>
 
-      {/* Navigation */}
-      <nav className="relative z-20 flex items-center justify-between px-6 md:px-12 py-8">
-
-        <motion.a
-          href="#home"
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="text-2xl font-black tracking-tighter"
-        >
-          OFFSCRIPT<span className="text-[#D7FF35]">®</span>
-        </motion.a>
-
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-          className="hidden md:flex items-center gap-10 text-xs uppercase tracking-[0.2em] text-white/50"
-        >
-          <a href="#manifesto" className="hover:text-[#D7FF35] transition-colors">Manifesto</a>
-          <a href="#playground" className="hover:text-[#D7FF35] transition-colors">Playground</a>
-          <a href="#gallery" className="hover:text-[#D7FF35] transition-colors">Gallery</a>
-        </motion.div>
-
-       
-<MagneticButton>
-  <motion.button
-    initial={{ opacity: 0 }}
-    animate={{ opacity: 1 }}
-    transition={{ delay: 0.3 }}
-    className="flex items-center gap-3 text-xs uppercase tracking-widest border border-white/20 rounded-full px-5 py-3 hover:bg-[#D7FF35] hover:text-black hover:border-[#D7FF35] transition-all duration-300"
-  >
-    Explore <ArrowUpRight size={15} />
-  </motion.button>
-</MagneticButton>
-
-
-      </nav>
+     
 
       {/* Hero content */}
       <div id="home" className="relative z-10 min-h-[75vh] flex flex-col justify-center px-6 md:px-12 py-12">
