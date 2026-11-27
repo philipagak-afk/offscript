@@ -64,7 +64,7 @@ function Contact() {
 
           <div className="flex gap-6">
   <a
-    href="https://github.com"
+    href="https://github.com/philipagak-afk"
     target="_blank"
     rel="noreferrer"
     className="text-white/50 hover:text-[#D7FF35] transition-colors text-sm"
@@ -73,7 +73,7 @@ function Contact() {
   </a>
 
   <a
-    href="https://linkedin.com"
+    href="www.linkedin.com/in/philip-okoth-513411355"
     target="_blank"
     rel="noreferrer"
     className="text-white/50 hover:text-[#D7FF35] transition-colors text-sm"
@@ -82,7 +82,7 @@ function Contact() {
   </a>
 
   <a
-    href="mailto:hello@offscript.studio"
+    href="mailto:philipagak@gmail.com"
     className="text-white/50 hover:text-[#D7FF35] transition-colors"
     aria-label="Email"
   >
