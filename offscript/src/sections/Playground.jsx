@@ -1,7 +1,7 @@
 
-import { useRef } from "react";
-import { motion, useMotionValue, useSpring } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
+import InteractiveObject from "../components/InteractiveObject";
 
 function FloatingObject({ children, className, delay = 0 }) {
   return (
@@ -24,26 +24,9 @@ function FloatingObject({ children, className, delay = 0 }) {
 }
 
 function Playground() {
-  const sectionRef = useRef(null);
-
-  const x = useMotionValue(0);
-  const y = useMotionValue(0);
-
-  const springX = useSpring(x, { stiffness: 80, damping: 20 });
-  const springY = useSpring(y, { stiffness: 80, damping: 20 });
-
-  const handleMouseMove = (e) => {
-    const rect = sectionRef.current.getBoundingClientRect();
-
-    x.set((e.clientX - rect.left - rect.width / 2) * 0.04);
-    y.set((e.clientY - rect.top - rect.height / 2) * 0.04);
-  };
-
   return (
     <section
-      ref={sectionRef}
       id="playground"
-      onMouseMove={handleMouseMove}
       className="relative min-h-screen bg-[#101010] text-[#F3F0E8] px-6 md:px-12 py-32 overflow-hidden"
     >
       <div className="flex justify-between text-xs tracking-[0.3em] uppercase text-white/40 mb-24">
@@ -60,23 +43,23 @@ function Playground() {
           <h2 className="text-[16vw] font-black leading-[0.8] tracking-[-0.09em]">
             WITH
           </h2>
+
           <span className="text-[#D7FF35] text-sm md:text-xl tracking-widest">
             THE<br />UNEXPECTED.
           </span>
         </div>
       </div>
 
-      <motion.div
-        style={{ x: springX, y: springY }}
-        className="absolute top-[35%] right-[15%] w-40 h-40 md:w-64 md:h-64"
-      >
+      {/* Interactive lime sphere */}
+      <InteractiveObject className="absolute top-[35%] right-[15%] w-40 h-40 md:w-64 md:h-64">
         <FloatingObject className="w-full h-full">
           <div className="w-full h-full rounded-full bg-[#D7FF35] shadow-[0_0_80px_rgba(215,255,53,0.2)] flex items-center justify-center">
             <span className="text-black text-5xl font-black">+</span>
           </div>
         </FloatingObject>
-      </motion.div>
+      </InteractiveObject>
 
+      {/* Floating outlined square */}
       <FloatingObject
         className="absolute bottom-[15%] left-[15%] w-24 h-24 md:w-36 md:h-36"
         delay={1}
@@ -86,6 +69,7 @@ function Playground() {
         </div>
       </FloatingObject>
 
+      {/* Floating circle */}
       <FloatingObject
         className="absolute top-[20%] right-[10%] w-12 h-12"
         delay={2}
