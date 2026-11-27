@@ -1,6 +1,5 @@
-
 import { motion } from "framer-motion";
-import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import MagneticButton from "../components/MagneticButton";
 
 function Contact() {
@@ -64,16 +63,32 @@ function Contact() {
           </div>
 
           <div className="flex gap-6">
-            <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="GitHub" className="text-white/50 hover:text-[#D7FF35] transition-colors">
-              <Github />
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="text-white/50 hover:text-[#D7FF35] transition-colors">
-              <Linkedin />
-            </a>
-            <a href="mailto:hello@offscript.studio" aria-label="Email" className="text-white/50 hover:text-[#D7FF35] transition-colors">
-              <Mail />
-            </a>
-          </div>
+  <a
+    href="https://github.com"
+    target="_blank"
+    rel="noreferrer"
+    className="text-white/50 hover:text-[#D7FF35] transition-colors text-sm"
+  >
+    GITHUB ↗
+  </a>
+
+  <a
+    href="https://linkedin.com"
+    target="_blank"
+    rel="noreferrer"
+    className="text-white/50 hover:text-[#D7FF35] transition-colors text-sm"
+  >
+    LINKEDIN ↗
+  </a>
+
+  <a
+    href="mailto:hello@offscript.studio"
+    className="text-white/50 hover:text-[#D7FF35] transition-colors"
+    aria-label="Email"
+  >
+    <Mail />
+  </a>
+</div>
 
           <p className="text-xs text-white/30">
             © 2026 OFFSCRIPT. ALL RIGHTS RESERVED.
