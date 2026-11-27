@@ -2,12 +2,16 @@
 import { useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import Preloader from "./components/Preloader";
+import Hero from "./sections/Hero";
+import CustomCursor from "./components/CustomCursor";
 
 function App() {
   const [loading, setLoading] = useState(true);
 
   return (
     <>
+      <CustomCursor />
+
       <AnimatePresence>
         {loading && (
           <Preloader
@@ -17,13 +21,7 @@ function App() {
         )}
       </AnimatePresence>
 
-      {!loading && (
-        <main className="min-h-screen bg-[#101010] text-[#F3F0E8] flex items-center justify-center">
-          <h1 className="text-5xl font-black">
-            WELCOME TO OFFSCRIPT<span className="text-[#D7FF35]">.</span>
-          </h1>
-        </main>
-      )}
+      {!loading && <Hero />}
     </>
   );
 }
