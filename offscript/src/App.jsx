@@ -7,6 +7,7 @@ import CustomCursor from "./components/CustomCursor";
 import Manifesto from "./sections/Manifesto";
 import Playground from "./sections/Playground";
 import Gallery from "./sections/Gallery";
+import Contact from "./sections/Contact";
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -30,6 +31,7 @@ function App() {
     <Manifesto />
     <Playground />
     <Gallery />
+    <Contact />
     </>
       )}
       </>
