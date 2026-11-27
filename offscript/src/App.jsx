@@ -4,6 +4,7 @@ import { AnimatePresence } from "framer-motion";
 import Preloader from "./components/Preloader";
 import Hero from "./sections/Hero";
 import CustomCursor from "./components/CustomCursor";
+import Manifesto from "./sections/Manifesto";
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -21,8 +22,13 @@ function App() {
         )}
       </AnimatePresence>
 
-      {!loading && <Hero />}
+      {!loading && (
+  <>
+    <Hero />
+    <Manifesto />
     </>
+      )}
+      </>
   );
 }
 
