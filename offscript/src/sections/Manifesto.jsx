@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import RevealText from "../components/RevealText";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -72,33 +73,33 @@ function Manifesto() {
       </div>
 
       {/* Animated typography */}
-      <div className="relative z-10 max-w-6xl">
+       <div className="relative z-10 max-w-6xl">
 
-        <h2 className="text-[13vw] md:text-[10vw] font-black leading-[0.85] tracking-[-0.08em] uppercase overflow-hidden">
-          <span className="manifesto-line block">
-            WE DON'T
-          </span>
-        </h2>
+  <h2 className="text-[13vw] md:text-[10vw] font-black leading-[0.85] tracking-[-0.08em] uppercase overflow-hidden">
+    <span className="manifesto-line block">
+      <RevealText>WE DON'T</RevealText>
+    </span>
+  </h2>
 
-        <h2 className="text-[13vw] md:text-[10vw] font-black leading-[0.85] tracking-[-0.08em] uppercase overflow-hidden">
-          <span className="manifesto-line block manifesto-accent">
-            FOLLOW.
-          </span>
-        </h2>
+  <h2 className="text-[13vw] md:text-[10vw] font-black leading-[0.85] tracking-[-0.08em] uppercase overflow-hidden">
+    <span className="manifesto-line block manifesto-accent">
+      <RevealText>FOLLOW.</RevealText>
+    </span>
+  </h2>
 
-        <h2 className="text-[13vw] md:text-[10vw] font-black leading-[0.85] tracking-[-0.08em] uppercase overflow-hidden">
-          <span className="manifesto-line block">
-            WE CREATE
-          </span>
-        </h2>
+  <h2 className="text-[13vw] md:text-[10vw] font-black leading-[0.85] tracking-[-0.08em] uppercase overflow-hidden">
+    <span className="manifesto-line block">
+      <RevealText>WE CREATE</RevealText>
+    </span>
+  </h2>
 
-        <h2 className="text-[13vw] md:text-[10vw] font-black leading-[0.85] tracking-[-0.08em] uppercase overflow-hidden">
-          <span className="manifesto-line block">
-            THE RULES.
-          </span>
-        </h2>
+  <h2 className="text-[13vw] md:text-[10vw] font-black leading-[0.85] tracking-[-0.08em] uppercase overflow-hidden">
+    <span className="manifesto-line block">
+      <RevealText>THE RULES.</RevealText>
+    </span>
+  </h2>
 
-      </div>
+</div>
 
       {/* Description */}
       <div className="mt-24 flex flex-col md:flex-row justify-between gap-12 items-end">
