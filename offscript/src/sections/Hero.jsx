@@ -1,6 +1,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
+import KineticText from "../components/KineticText";
 
 
 function Hero() {
@@ -43,7 +44,7 @@ function Hero() {
             transition={{ delay: 0.5, duration: 1, ease: [0.22, 1, 0.36, 1] }}
             className="text-[17vw] md:text-[15vw] leading-[0.78] font-black tracking-[-0.09em] uppercase"
           >
-            THINK
+            <KineticText text="THINK" />
           </motion.h1>
 
           <div className="flex items-center gap-4 md:gap-8">
@@ -63,7 +64,7 @@ function Hero() {
               transition={{ delay: 0.7, duration: 1, ease: [0.22, 1, 0.36, 1] }}
               className="text-[17vw] md:text-[15vw] leading-[0.85] font-black tracking-[-0.09em] uppercase text-[#D7FF35]"
             >
-              DIFFERENT.
+              <KineticText text="DIFFERENT." />
             </motion.h1>
 
           </div>
