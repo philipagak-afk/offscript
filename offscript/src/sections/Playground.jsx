@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import InteractiveObject from "../components/InteractiveObject";
+import KineticText from "../components/KineticText";
 
 function FloatingObject({ children, className, delay = 0 }) {
   return (
@@ -36,12 +37,12 @@ function Playground() {
 
       <div className="relative z-10">
         <h2 className="text-[16vw] font-black leading-[0.8] tracking-[-0.09em]">
-          PLAY
+          <KineticText text="PLAY" />
         </h2>
 
         <div className="flex items-center gap-4">
           <h2 className="text-[16vw] font-black leading-[0.8] tracking-[-0.09em]">
-            WITH
+            <KineticText text="WITH" />
           </h2>
 
           <span className="text-[#D7FF35] text-sm md:text-xl tracking-widest">
